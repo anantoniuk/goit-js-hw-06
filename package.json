@@ -1,0 +1,26 @@
+{
+  "name": "goit-js-hw-06",
+  "version": "1.0.0",
+  "description": "Project creation with Parcel ",
+  "type": "module",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anantoniuk/goit-js-hw-06.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anantoniuk/goit-js-hw-06/issues"
+  },
+  "homepage": "https://github.com/anantoniuk/goit-js-hw-06",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4"
+  }
+}
