@@ -1,0 +1,2 @@
+var t;let e,o=(t,e)=>Math.round(Math.random()*(e-t)+t),r=()=>{let t=[];for(let e=0;e<3;e++){let e=o(0,255);t.push(e)}return`rgb(${t[0]} ${t[1]} ${t[2]})`},n=document.querySelector("[data-num]"),l=document.querySelector("[data-fruit]"),u=document.querySelector("[data-box]");n.textContent=o(2,10),n.style.color=r(),u.style.backgroundColor=r(),e=o(0,(t=["Яблуко","Банан","Апельсин","Манго"]).length-1),l.textContent=t[e];
+//# sourceMappingURL=goit-js-hw-06.7362df0f.js.map
